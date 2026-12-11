@@ -5,6 +5,18 @@ Dữ liệu (danh mục, đối chiếu) có số phiên bản riêng trong từ
 
 ## [Unreleased]
 
+## [0.5.3] - 2026-12-11
+
+### Sửa lỗi
+- Sổ `REG-DP`, sheet “Yêu cầu chủ thể”: hạn phản hồi 02 ngày làm việc dùng lịch nghỉ bổ sung do đơn vị điền. Khi chưa có lịch, công thức chỉ loại thứ Bảy và Chủ nhật.
+- Giữ hạn gốc khi gia hạn vượt trần theo loại yêu cầu, không phải lần đầu hoặc thiếu tham chiếu thông báo và căn cứ. Cờ kiểm tra không thay cho quyết định của người xử lý.
+- Chuyển “Khiếu nại” và loại yêu cầu không có quy tắc sang rà soát thủ công, không tự áp hạn. Sửa nhánh “Cung cấp dữ liệu” về 10 ngày; nhánh 15 ngày qua bên xử lý/bên thứ ba tại khoản 3 Điều 5 NĐ 356 áp cho chỉnh sửa.
+- Bổ sung kiểm thử công thức trên chính tệp Excel trong ZIP phát hành. Không thay đổi sheet “Vi phạm”.
+
+### English
+- REG-DP now accepts a non-working-day calendar, checks extension limits and evidence without moving the original deadline when validation fails, and routes complaints/unmapped types to manual review.
+- Corrected the 10-day data-provision deadline; the 15-day third-party branch under Article 5(3) applies to correction. The breach sheet is unchanged.
+
 ## [0.5.2] - 2026-11-17
 
 ### Thay đổi

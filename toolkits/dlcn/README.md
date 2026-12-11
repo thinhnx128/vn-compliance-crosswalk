@@ -51,7 +51,7 @@ trên đây và trong `phat-hanh/SHA256SUMS`.
 | File | Nội dung |
 |---|---|
 | `CHK-DP` Bộ tự kiểm tra (Excel) | Sheet **Sàng lọc**: 4 câu để biết doanh nghiệp có được miễn một số nghĩa vụ theo quy mô không (Luật Điều 38). Sheet **Tự kiểm tra**: 22 câu, mỗi câu có căn cứ điều, khoản và ghi rõ là luật định hay thực tiễn tốt. Sheet **Kết quả**: tự tính điểm theo 10 nhóm |
-| `REG-DP` Sổ bảo vệ dữ liệu cá nhân (Excel) | Hoạt động xử lý; bên xử lý và chuyển xuyên biên giới; yêu cầu của chủ thể (hạn phản hồi 02 ngày làm việc và hạn thực hiện tự tính theo loại yêu cầu); vi phạm (hạn 72 giờ tự tính) |
+| `REG-DP` Sổ bảo vệ dữ liệu cá nhân (Excel) | Hoạt động xử lý; bên xử lý và chuyển xuyên biên giới; yêu cầu của chủ thể (hạn phản hồi 02 ngày làm việc có lịch nghỉ bổ sung; cảnh báo gia hạn và loại cần rà soát thủ công); vi phạm (hạn 72 giờ tự tính) |
 | `DP-00` | Mẫu báo cáo chẩn đoán mức sẵn sàng |
 | `DP-01` | Chính sách bảo vệ dữ liệu cá nhân |
 | `DP-02` | Thông báo về xử lý dữ liệu cá nhân |
@@ -167,7 +167,7 @@ checksum of the copy in the repository is the one given above and in `phat-hanh/
 | File | Content |
 |---|---|
 | `CHK-DP` Self-assessment (Excel) | **Screening** sheet: 4 questions on whether size-based exemptions apply (Law, Article 38). **Self-assessment** sheet: 22 questions, each citing its article and clause and marked as a legal requirement or good practice. **Results** sheet: automatic scoring across 10 groups |
-| `REG-DP` Personal data protection register (Excel) | Processing activities; processors and cross-border transfers; data subject requests (2-working-day response deadline and fulfilment deadline calculated by request type); breaches (72-hour deadline calculated) |
+| `REG-DP` Personal data protection register (Excel) | Processing activities; processors and cross-border transfers; data subject requests (two-working-day response with configurable holidays, extension checks, and manual review for unmapped types); breaches (72-hour deadline calculated) |
 | `DP-00` | Readiness assessment report template |
 | `DP-01` | Personal data protection policy |
 | `DP-02` | Personal data processing notice |
